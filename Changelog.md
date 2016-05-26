@@ -1,3 +1,6 @@
+### Version 1.5.1
+- Added a SASS reference on each themes
+
 ### Version 1.5.0
 - Added more themes for gwt-material
  - amber
