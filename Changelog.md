@@ -1,3 +1,12 @@
+### Version 1.5.2
+- Dynamic Theme Support for gwt-material-addin components
+ - Rich Editor
+ - Stepper 
+ - TreeItem
+ - Window 
+ - File Uploader
+ - Time Picker
+
 ### Version 1.5.1
 - Added a SASS reference on each themes
 
