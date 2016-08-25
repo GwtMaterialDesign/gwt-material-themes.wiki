@@ -1,3 +1,7 @@
+### Version 1.6.0
+- Dynamic Theme Support
+ - Rating
+
 ### Version 1.5.2
 - Dynamic Theme Support for gwt-material-addin components
  - Rich Editor
