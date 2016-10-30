@@ -1,3 +1,9 @@
+### Version 2.0-rc1
+<b> Dynamic Theming (Thanks @BenDol) </b>
+- Shorten the Module Name of each themes
+  - ```<inherits name="...GwtMaterialThemeBlue" />``` -> ```<inherits name="...ThemeBlue" />```
+- Split Theme resources
+- Support Dynamic Theming
 ### Version 1.6.0
 - Dynamic Theme Support
  - Rating
