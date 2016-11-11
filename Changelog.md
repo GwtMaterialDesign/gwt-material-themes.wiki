@@ -1,3 +1,7 @@
+### Version 2.0-rc2
+- Clean up and Enhancement
+- Avoid duplication of font imports.
+
 ### Version 2.0-rc1
 <b> Dynamic Theming (Thanks @BenDol) </b>
 - Shorten the Module Name of each themes
