@@ -1,3 +1,6 @@
+### Version 2.0-rc3
+- Update for changes in MaterialWindow
+
 ### Version 2.0-rc2
 - Clean up and Enhancement
 - Avoid duplication of font imports.
