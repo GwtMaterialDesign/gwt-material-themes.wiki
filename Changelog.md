@@ -1,3 +1,10 @@
+### Version 2.0-rc5
+- Fixed - Table Top Panel style - proper fixed for overriden background.
+
+### Version 2.0-rc4
+- Fixed Param toolbarColor of Window Ignored #552
+- Fixed Theme issue on ComboBox multiple select #15
+
 ### Version 2.0-rc3
 - Update for changes in MaterialWindow
 
