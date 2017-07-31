@@ -1,3 +1,6 @@
+### Version 2.0-rc6
+- Upgrade GWT Version to 2.8.1
+
 ### Version 2.0-rc5
 - Fixed - Table Top Panel style - proper fixed for overriden background.
 
