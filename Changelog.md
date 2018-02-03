@@ -1,3 +1,9 @@
+### Version 2.0.1
+- Bug Fixes for 2.0
+
+### Version 2.0
+- Upgrade GWT Version to 2.8.2
+
 ### Version 2.0-rc7
 - Minor cleanups on css themes.
 
