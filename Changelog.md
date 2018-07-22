@@ -1,3 +1,6 @@
+### Version 2.1
+- Bug Fixes and additional dynamic styles for Incubator Widgets
+
 ### Version 2.0.1
 - Bug Fixes for 2.0
 
