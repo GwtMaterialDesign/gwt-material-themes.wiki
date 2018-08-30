@@ -1,3 +1,6 @@
+### Version 2.1.1
+- Bug Fixes for Custom Theme
+
 ### Version 2.1
 - Bug Fixes and additional dynamic styles for Incubator Widgets
 
