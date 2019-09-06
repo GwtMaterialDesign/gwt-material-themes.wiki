@@ -31,7 +31,7 @@ $primary-color-light: lighten($primary-color, 15%) !default;
 $primary-color-dark: darken($primary-color, 15%) !default; 
 ```
 
-## Step 4:
+## Step 4
 
 After you setup the variable scss file, next thing you should do is to install the project with profile `generateTheme` enabled. See the maven command below
 
